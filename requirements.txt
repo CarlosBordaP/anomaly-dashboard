@@ -1,0 +1,8 @@
+streamlit
+pandas
+supabase
+python-dotenv
+plotly
+matplotlib
+matplotlib-venn
+numpy

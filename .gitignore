@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/
+*.db
+*.sqlite3
+.env
+venv/
+env/
+notebook/
